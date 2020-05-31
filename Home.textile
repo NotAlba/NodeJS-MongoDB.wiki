@@ -24,7 +24,8 @@ Restaurant{
     {"diaSetmana": {"$numberInt":"4"},"horaIni":"12:00","horaFi":"00:00"},
     {"diaSetmana": {"$numberInt":"5"},"horaIni":"12:00","horaFi":"00:00"},
     {"diaSetmana": {"$numberInt":"6"},"horaIni":"12:00","horaFi":"00:00"},
-    {"diaSetmana":{"$numberInt":"7"},"horaIni":"12:00","horaFi":"00:00"}]
+    {"diaSetmana":{"$numberInt":"7"},"horaIni":"12:00","horaFi":"00:00"}
+]
 }
 
 counters{
